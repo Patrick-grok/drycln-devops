@@ -9,6 +9,10 @@ describe('calcReadyHours — срок готовности, ч', () => {
     expect(calcReadyHours('fast')).toBe(48);
   });
 
+  test('экспресс → 12', () => {
+    expect(calcReadyHours('express')).toBe(12);
+  });
+
   test('неизвестное значение — ошибка', () => {
     expect(() => calcReadyHours('abc')).toThrow();
   });
