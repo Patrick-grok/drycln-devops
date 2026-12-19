@@ -28,7 +28,7 @@ cd ansible && ansible-playbook -i inventory.ini deploy.yml -K --ask-vault-pass
 ## Доказательства
 - Pull Request: https://github.com/Patrick-grok/drycln-devops/pulls?q=is%3Apr
 - Красный запуск CI: https://github.com/Patrick-grok/drycln-devops/actions/runs/50501672790
-- Зелёный запуск CI: https://github.com/Patrick-grok/drycln-devops/actions/runs/50501672790
+- Зелёный запуск CI: https://github.com/Patrick-grok/drycln-devops/actions/runs/50502075284
 - Образ GHCR: ghcr.io/patrick-grok/drycln-devops (sha-30e37a55666d1ae9b2791760629834c3102e8faf)
 - Docker Hub: patr1ckstar/drycln-api:1.0
 - Релиз: тег [v1.0.0](https://github.com/Patrick-grok/drycln-devops/releases/tag/v1.0.0)
