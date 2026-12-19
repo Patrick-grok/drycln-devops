@@ -2,6 +2,7 @@
 const LEVELS = {
   standard: 96, // обычный
   fast:     48, // быстрый
+  express:  12, // экспресс
 };
 
 function calcReadyHours(level) {
