@@ -32,3 +32,8 @@ cd ansible && ansible-playbook -i inventory.ini deploy.yml -K --ask-vault-pass
 - Образ GHCR: ghcr.io/patrick-grok/drycln-devops (sha-30e37a55666d1ae9b2791760629834c3102e8faf)
 - Docker Hub: patr1ckstar/drycln-api:1.0
 - Релиз: тег [v1.0.0](https://github.com/Patrick-grok/drycln-devops/releases/tag/v1.0.0)
+
+## Портфолио
+- Паспорт проекта: [docx](portfolio/Pasport_proekta_Aygunov.docx) · [pdf](portfolio/Pasport_proekta_Aygunov.pdf)
+- Презентация: [pptx](portfolio/Prezentatsiya_Aygunov.pptx) · [pdf](portfolio/Prezentatsiya_Aygunov.pdf)
+- Отчёт со скриншотами: [pdf](portfolio/Otchet_Aygunov.pdf)
